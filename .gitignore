@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+runs/
+bench-out/
+repos/
+cases/*.tmp
+tmp/
+*.log
+.env
