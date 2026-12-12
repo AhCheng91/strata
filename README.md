@@ -7,7 +7,7 @@ code, explains the causal chain, writes the patch, and proves it by applying the
 the repository's own test suite. If the patch fails, the real failure goes back into the same
 conversation and it tries again — no summarising, no eviction, no retrieval.
 
-Built for **The Contextmaxxing Competition** (SubQ Savant), entered in *Best Coding Application* and
+Built for **The Contextmaxxing Competition** (SubQ Savant); it fits both *Best Coding Application* and
 *Best Agent Workflow*.
 
 ```
