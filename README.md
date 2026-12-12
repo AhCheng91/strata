@@ -141,7 +141,8 @@ Full method, per-case numbers, per-case root causes and the honest limits:
 
 ## What the answer looks like
 
-Every run produces a self-contained HTML report (`report.html`) and a machine-readable `run.json`:
+Every run produces a self-contained HTML report (`report.html`) and a machine-readable `run.json`.
+The report of the hero run is checked in: [`docs/report-hero.html`](docs/report-hero.html). It shows:
 the diagnosis, the ranked root-cause commits with quoted evidence, the causal chain, the patch, the
 regression test it proposes, the before/after test output, the repair rounds, and an **evidence
 ledger** in which every claim is checked against the bundle:
